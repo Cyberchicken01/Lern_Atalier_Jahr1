@@ -235,9 +235,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Den ersten noch offenen Abschnitt von Modul 3 in Python Essentials 1 bearbeiten und die zugehörigen Übungen lösen.
-- [ ] Die ersten drei Einführungsübungen auf Learn Git Branching lösen und die verwendeten Befehle mit ihrer Bedeutung notieren.
-- [ ] Recherchieren, wie man mit Python die CPU- und RAM-Auslastung ausliest. Die benötigte Bibliothek und drei konkrete Schritte für den Einstieg in den Systemmonitor notieren.
+- [x] Den ersten noch offenen Abschnitt von Modul 3 in Python Essentials 1 bearbeiten und die zugehörigen Übungen lösen.
+- [x] Die ersten drei Einführungsübungen auf Learn Git Branching lösen und die verwendeten Befehle mit ihrer Bedeutung notieren.
+- [x] Recherchieren, wie man mit Python die CPU- und RAM-Auslastung ausliest. Die benötigte Bibliothek und drei konkrete Schritte für den Einstieg in den Systemmonitor notieren.
 
 #### Tagesreflexion
 <!--
@@ -247,7 +247,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich im Python-Kurs weitergelernt und mir Bedingungen mit if, elif und else, Schleifen sowie logische und bitweise Operationen angeschaut. Die Übungen auf Learn Git Branching haben mir gefallen, weil die Abläufe dort anschaulich dargestellt werden. Ausserdem habe ich zum Systemmonitor recherchiert und die Bibliothek psutil gefunden. Dabei habe ich nachgeschaut, wie die grundlegende Programmlogik aufgebaut sein könnte. Eigenen Code für den Systemmonitor habe ich noch nicht geschrieben.
 
 
 <!--
@@ -265,9 +265,10 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Im Python-Essentials-1-Kurs den nächsten offenen Abschnitt von Modul 3 bearbeiten und die zugehörigen Übungen lösen.
+- [ ] Drei weitere Übungen auf Learn Git Branching lösen und die verwendeten Befehle mit ihrer Bedeutung notieren.
+- [ ] Herausfinden, wie psutil die CPU- und RAM-Auslastung ausliest, und den Ablauf des Systemmonitors in eigenen Worten festhalten.
+- [ ] psutil installieren und ein erstes kleines Programm schreiben, das die RAM-Auslastung im Terminal anzeigt. Den Code nachvollziehen, testen und auf GitHub hochladen.
 
 
 #### Tagesreflexion
