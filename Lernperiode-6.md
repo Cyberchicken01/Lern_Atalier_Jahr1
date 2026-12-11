@@ -265,9 +265,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Im Python-Essentials-1-Kurs den nächsten offenen Abschnitt von Modul 3 bearbeiten und die zugehörigen Übungen lösen.
-- [ ] Drei weitere Übungen auf Learn Git Branching lösen und die verwendeten Befehle mit ihrer Bedeutung notieren.
-- [ ] Herausfinden, wie psutil die CPU- und RAM-Auslastung ausliest, und den Ablauf des Systemmonitors in eigenen Worten festhalten.
+- [x] Im Python-Essentials-1-Kurs den nächsten offenen Abschnitt von Modul 3 bearbeiten und die zugehörigen Übungen lösen.
+- [x] Drei weitere Übungen auf Learn Git Branching lösen und die verwendeten Befehle mit ihrer Bedeutung notieren.
+- [x] Herausfinden, wie psutil die CPU- und RAM-Auslastung ausliest, und den Ablauf des Systemmonitors in eigenen Worten festhalten.
 - [ ] psutil installieren und ein erstes kleines Programm schreiben, das die RAM-Auslastung im Terminal anzeigt. Den Code nachvollziehen, testen und auf GitHub hochladen.
 
 
@@ -279,14 +279,14 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich mich im Python-Kurs mit Schleifen und Listen beschäftigt und angefangen, das Sortieren mit Bubble Sort kennenzulernen. Dabei musste ich genauer darauf achten, wie die einzelnen Listenelemente verglichen und vertauscht werden. Zusätzlich habe ich drei Übungen auf der Lernplattform gelöst. Für meinen Systemmonitor habe ich weiter zu psutil recherchiert und mir angeschaut, wie die Bibliothek CPU- und RAM-Auslastung auslesen kann. Installiert oder programmiert habe ich dazu noch nichts. Als Nächstes möchte ich die Sortierlogik besser verstehen und danach erste Systemwerte auslesen.
 
 
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
 
-### Planung 18.11.2026
+### Planung 18.12.2026
 <!--
 Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
 Umfang: ca. 30 - 60 Minuten je Arbeitspaket
@@ -297,10 +297,10 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-
+- [ ] Im Python-Kurs den Abschnitt zu Bubble Sort weiterbearbeiten und anhand einer Liste mit fünf Zahlen erklären, wie die Elemente sortiert werden.
+- [ ] Drei weitere Übungen auf Learn Git Branching lösen und die neu verwendeten Befehle mit ihrer Bedeutung notieren.
+- [ ] psutil installieren und ein erstes kleines Programm schreiben, das die RAM-Auslastung im Terminal anzeigt.
+- [ ] Das Programm ausführen, die einzelnen Codezeilen in eigenen Worten erklären und die README um den aktuellen Stand ergänzen. Anschliessend die Änderungen committen und auf GitHub hochladen.
 
 #### Tagesreflexion
 <!--
