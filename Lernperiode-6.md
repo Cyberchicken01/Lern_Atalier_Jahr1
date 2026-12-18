@@ -297,10 +297,10 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Im Python-Kurs den Abschnitt zu Bubble Sort weiterbearbeiten und anhand einer Liste mit fünf Zahlen erklären, wie die Elemente sortiert werden.
-- [ ] Drei weitere Übungen auf Learn Git Branching lösen und die neu verwendeten Befehle mit ihrer Bedeutung notieren.
-- [ ] psutil installieren und ein erstes kleines Programm schreiben, das die RAM-Auslastung im Terminal anzeigt.
-- [ ] Das Programm ausführen, die einzelnen Codezeilen in eigenen Worten erklären und die README um den aktuellen Stand ergänzen. Anschliessend die Änderungen committen und auf GitHub hochladen.
+- [x] Im Python-Kurs den Abschnitt zu Bubble Sort weiterbearbeiten und anhand einer Liste mit fünf Zahlen erklären, wie die Elemente sortiert werden.
+- [x] Drei weitere Übungen auf Learn Git Branching lösen und die neu verwendeten Befehle mit ihrer Bedeutung notieren.
+- [x] psutil installieren und ein erstes kleines Programm schreiben, das die RAM-Auslastung im Terminal anzeigt.
+- [x] Das Programm ausführen, die einzelnen Codezeilen in eigenen Worten erklären und die README um den aktuellen Stand ergänzen. Anschliessend die Änderungen committen und auf GitHub hochladen.
 
 #### Tagesreflexion
 <!--
