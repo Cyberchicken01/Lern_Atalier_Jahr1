@@ -310,7 +310,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich Bubble Sort genauer angeschaut und an einer Liste mit fünf Zahlen verfolgt, welche benachbarten Werte verglichen und vertauscht werden. Besonders die mehrfachen Durchläufe musste ich mir nochmals ansehen. Danach habe ich drei weitere Übungen auf Learn Git Branching bearbeitet und das Erstellen sowie Wechseln von Branches geübt. Für den Systemmonitor habe ich in der psutil-Dokumentation nachgeschaut, wie man Informationen zum Arbeitsspeicher erhält. Dabei habe ich die Funktion virtual_memory() und den Wert percent kennengelernt. Ich habe die benötigten Schritte notiert, aber psutil noch nicht installiert und noch keinen eigenen Systemmonitor-Code geschrieben.
 
 
 <!--
@@ -327,4 +327,8 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+In dieser Lernperiode wollte ich Python lernen, sicherer mit Git arbeiten und ein eigenes Projekt beginnen. Zuerst hatte ich eine Wetter-App geplant, entschied mich dann aber für einen Systemmonitor, weil mich Betriebssysteme und KI stärker interessieren. Im Kurs Python Essentials 1 habe ich Modul 2 abgeschlossen und anschliessend unter anderem Bedingungen, Schleifen, Listen sowie logische und bitweise Operationen kennengelernt. Gegen Ende habe ich mich auch mit Bubble Sort beschäftigt und begonnen, die einzelnen Sortierschritte nachzuvollziehen.
+
+Ausserdem habe ich ein lokales Git-Repository eingerichtet, mit GitHub verbunden und eine README erstellt. Die Übungen auf Learn Git Branching haben mir gefallen, weil sie die Abläufe anschaulich darstellen. Für den Systemmonitor habe ich recherchiert und die Bibliothek psutil gefunden, die ich später zum Auslesen von Systemwerten verwenden möchte.
+
+Eine funktionierende Anwendung ist noch nicht entstanden, deshalb habe ich mein ursprüngliches Projektziel nur teilweise erreicht. Mein grösstes Lernresultat ist, dass ich zuerst die Grundlagen verstehen und selbst anwenden muss, bevor ich ein grösseres Programm entwickeln kann. Für die nächste Lernperiode nehme ich mir vor, kleinere Arbeitspakete zu planen und gelernte Inhalte häufiger direkt mit eigenen Übungen auszuprobieren.
